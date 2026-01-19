@@ -1,0 +1,95 @@
+{
+  "post": [
+    {
+      "id": "post_001",
+      "user": {
+        "id": "user_005",
+        "username": "surya",
+        "profilePic": "https://randomuser.me/api/portraits/men/52.jpg"
+      },
+      "image": "https://picsum.photos/seed/post001/800/800",
+      "caption": "Morning vibes ☀️ #sunrise",
+      "likes": 150,
+      "shareCount": 12,
+      "commentCount": 2,
+      "comments": [
+        {
+          "user": {
+            "id": "user_002",
+            "username": "jane_doe",
+            "profilePic": "https://randomuser.me/api/portraits/women/44.jpg"
+          },
+          "comment": "Beautiful view!"
+        },
+        {
+          "user": {
+            "id": "user_003",
+            "username": "alex_90",
+            "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+          },
+          "comment": "Where is this?"
+        }
+      ],
+      "timestamp": "2026-01-17T06:30:00Z"
+    }
+  ],
+  "Profile": {
+    "id": "user_002",
+    "active": true,
+    "username": "jane_doe",
+    "profilePic": "https://randomuser.me/api/portraits/women/44.jpg",
+    "following": [
+      {
+        "id": [
+          "user_003",
+          "user_004",
+          "user_005"
+        ]
+      }
+    ],
+    "postCount": 0,
+    "followersCount": 99,
+    "followingCount": 99
+  },
+  "suggesions": [
+    {
+      "id": "user_005",
+      "username": "surya",
+      "profilePic": "https://randomuser.me/api/portraits/men/52.jpg"
+    }
+  ],
+  "Others": [
+    {
+      "id": "user_005",
+      "active": true,
+      "username": "surya",
+      "profilePic": "https://randomuser.me/api/portraits/men/52.jpg",
+      "following": [
+        {
+          "id": [
+            "user_003",
+            "user_004",
+            "user_005"
+          ]
+        }
+      ],
+      "postCount": 0,
+      "followersCount": 99,
+      "followingCount": 99
+    }
+  ],
+  "users": [
+    {
+      "id": "506b",
+      "username": "surya",
+      "Email": "haha69206@gmail.com",
+      "password": "madhu31dec"
+    },
+    {
+      "id": "d1df",
+      "username": "madhu",
+      "Email": "surya@gmail.com",
+      "password": "madhu31dec"
+    }
+  ]
+}
